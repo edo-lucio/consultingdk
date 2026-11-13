@@ -1,0 +1,7 @@
+# Serve the static HTML site directly; prefer index.html over any
+# leftover index.php from the previous WordPress install.
+DirectoryIndex index.html index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine Off
+</IfModule>
